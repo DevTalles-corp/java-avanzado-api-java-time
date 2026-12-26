@@ -36,7 +36,7 @@ public class ExampleOperaciones {
 //        }
 
 //        LocalTime now = LocalTime.now();
-//        LocalTime classStartTime = LocalTime.of(13, 30); // 14:30 hs
+//        LocalTime classStartTime = LocalTime.of(13, 30); // 13:30 hs
 //
 //        if (now.isBefore(classStartTime)) {
 //            System.out.println("📚 La clase todavía no comenzó.");
