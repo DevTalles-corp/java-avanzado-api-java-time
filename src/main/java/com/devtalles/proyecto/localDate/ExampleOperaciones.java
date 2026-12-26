@@ -25,11 +25,11 @@ public class ExampleOperaciones {
 
 //        LocalDate today = LocalDate.now();
 //
-//        LocalDate deliberyDate = LocalDate.of(2025, 6, 17);
+//        LocalDate deliveryDate = LocalDate.of(2025, 6, 17);
 //
-//        if(today.isBefore(deliberyDate)){
+//        if(today.isBefore(deliveryDate)){
 //            System.out.println("Aún no llego la fecha de entrega");
-//        }else if(today.isAfter(deliberyDate)){
+//        }else if(today.isAfter(deliveryDate)){
 //            System.out.println("Ya paso la fecha de entrega");
 //        }else{
 //            System.out.println("Hoy es la fecha de entrega");
